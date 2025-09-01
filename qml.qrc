@@ -1,0 +1,34 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>RightSceneRoot.qml</file>
+        <file>ShadowMapLight.qml</file>
+        <file>ShadowMapFrameGraph.qml</file>
+        <file>AdsEffect.qml</file>
+        <file>AdsMaterial.qml</file>
+        <file>shaders/ads.frag</file>
+        <file>shaders/ads.vert</file>
+        <file>shaders/shadowmap.frag</file>
+        <file>shaders/shadowmap.vert</file>
+        <file>shaders/es3/ads.frag</file>
+        <file>shaders/es3/ads.vert</file>
+        <file>shaders/es3/shadowmap.frag</file>
+        <file>shaders/es3/shadowmap.vert</file>
+        <file>B1.qml</file>
+        <file>P1.qml</file>
+        <file>R11.qml</file>
+        <file>R12.qml</file>
+        <file>R21.qml</file>
+        <file>R22.qml</file>
+        <file>R31.qml</file>
+        <file>R32.qml</file>
+        <file>R41.qml</file>
+        <file>R42.qml</file>
+        <file>R51.qml</file>
+        <file>R52.qml</file>
+        <file>R61.qml</file>
+        <file>R62.qml</file>
+        <file>Transformations.js</file>
+        <file>Connection.qml</file>
+    </qresource>
+</RCC>

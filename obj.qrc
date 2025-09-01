@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/obj/B1.obj</file>
+        <file>assets/obj/P1.obj</file>
+        <file>assets/obj/R11.obj</file>
+        <file>assets/obj/R12.obj</file>
+        <file>assets/obj/R21.obj</file>
+        <file>assets/obj/R22.obj</file>
+        <file>assets/obj/R31.obj</file>
+        <file>assets/obj/R32.obj</file>
+        <file>assets/obj/R41.obj</file>
+        <file>assets/obj/R42.obj</file>
+        <file>assets/obj/R51.obj</file>
+        <file>assets/obj/R52.obj</file>
+        <file>assets/obj/R61.obj</file>
+        <file>assets/obj/R62.obj</file>
+    </qresource>
+</RCC>
